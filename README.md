@@ -22,7 +22,7 @@ Tingginya attrition dapat berdampak pada keberlangsungan operasional perusahaan,
 
 ### Persiapan
 
-Sumber data: ....
+Sumber data: employee_data.csv
 
 Setup environment:
 
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 ## Business Dashboard
 
-Business dashboard dibuat menggunakan [Metabase / Looker Studio / Tableau] untuk memudahkan tim HR memantau rasio attrition secara interaktif berdasarkan segmen karyawan. Dashboard ini menampilkan:
+Business dashboard dibuat untuk memudahkan tim HR memantau rasio attrition secara interaktif berdasarkan segmen karyawan. Dashboard ini menampilkan:
 
 - Ringkasan Metrik Utama (KPI): Total karyawan aktif, total karyawan attrition, dan persentase attrition rate keseluruhan (16,92%).
 - Analisis Beban Kerja & Jabatan: Perbandingan tingkat attrition antara karyawan lembur (OverTime) vs non-lembur, serta distribusi berdasarkan departemen dan jabatan (JobRole).
