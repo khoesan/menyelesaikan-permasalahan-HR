@@ -28,20 +28,21 @@ Tingginya *attrition* dapat berdampak pada keberlangsungan operasional perusahaa
 * **Deskripsi Target (`Attrition`):** Variabel target yang merepresentasikan status keluarnya karyawan dari perusahaan, di mana nilai `1` (`Yes`) menandakan karyawan keluar (*attrition*) dan nilai `0` (`No`) menandakan karyawan tetap bertahan.
 
 #### Setup Environment
-Proyek ini dijalankan menggunakan **Python 3.10.12`**.
+Proyek ini dijalankan menggunakan **Python 3.10.12**.
 
 1. Buat *virtual environment* baru:
-   ```bash
+```bash
    python -m venv env
 
 ```
+
 
 2. Aktifkan *virtual environment*:
 * **Windows (Command Prompt):**
 ```cmd
 env\Scripts\activate.bat
-
 ```
+
 
 
 * **Windows (PowerShell):**
