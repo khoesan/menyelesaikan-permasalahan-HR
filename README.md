@@ -93,8 +93,6 @@ Dashboard dibuat menggunakan **Looker Studio** dan dapat diakses secara daring t
 
 ## Business Dashboard
 
-![Business Dashboard]
-
 Dashboard bertujuan membantu HR memantau _attrition_ dan mengenali kelompok karyawan yang paling berisiko. Semua angka dihitung dari **1.058 karyawan berlabel** dan sama dengan notebook. Seluruh grafik faktor menampilkan _attrition rate_ (persentase karyawan keluar per kategori), bukan jumlah, karena ukuran kelompok sangat berbeda.
 
 **Cara membaca:** bandingkan batang setiap kategori dengan angka keseluruhan **16,92%**. Kategori di atas angka tersebut berisiko lebih tinggi. Perhatikan juga jumlah karyawan (n) pada kategori kecil, karena _rate_-nya kurang stabil. Filter Department dan JobRole dapat dipakai untuk menelusuri kelompok tertentu.
